@@ -1,0 +1,66 @@
+{
+  "purchase_rate": 15.474452554744525,
+  "n_rows": 12205,
+  "n_cols": 18,
+  "best_model": "Gradient Boosting",
+  "results": [
+    {
+      "Modèle": "Gradient Boosting",
+      "Accuracy": 0.9033,
+      "Precision": 0.7122,
+      "Recall": 0.6414,
+      "F1-score": 0.6749,
+      "ROC-AUC": 0.9369,
+      "PR-AUC": 0.7405
+    },
+    {
+      "Modèle": "Logistic Regression",
+      "Accuracy": 0.8451,
+      "Precision": 0.5033,
+      "Recall": 0.7958,
+      "F1-score": 0.6166,
+      "ROC-AUC": 0.9116,
+      "PR-AUC": 0.6647
+    },
+    {
+      "Modèle": "Random Forest",
+      "Accuracy": 0.8947,
+      "Precision": 0.7376,
+      "Recall": 0.5079,
+      "F1-score": 0.6016,
+      "ROC-AUC": 0.9206,
+      "PR-AUC": 0.7201
+    },
+    {
+      "Modèle": "KNN (k=7)",
+      "Accuracy": 0.8742,
+      "Precision": 0.6777,
+      "Recall": 0.3743,
+      "F1-score": 0.4823,
+      "ROC-AUC": 0.8264,
+      "PR-AUC": 0.531
+    }
+  ],
+  "thresholds": [
+    {
+      "Seuil": 0.5,
+      "Precision": 0.7122,
+      "Recall": 0.6414,
+      "F1-score": 0.6749
+    },
+    {
+      "Seuil": 0.35,
+      "Precision": 0.6488,
+      "Recall": 0.7304,
+      "F1-score": 0.6872
+    }
+  ],
+  "best_metrics": {
+    "accuracy": 0.9033183121671446,
+    "precision": 0.7122093023255814,
+    "recall": 0.6413612565445026,
+    "f1": 0.6749311294765841,
+    "roc_auc": 0.9369210387800717,
+    "pr_auc": 0.7404923909687589
+  }
+}
